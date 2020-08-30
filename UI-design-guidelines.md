@@ -18,19 +18,18 @@ The event screen lists the upcoming events of the club. The list of events would
 This screen would also contain a side drawer for providing accessibility to features like 
 - Past and archived events
 - Switching theme
-- Send Feedbacks
+- Send feedbacks/report issues
 - Logout button
 
 ## Event Details Page
 
-This screen opens when the user taps on the events from the event screen. It would provide more details about the event like
+This screen opens when the user taps on the events from the event screen. It would provide more details which would be applicable to the event like
 - Time
 - Date with duration
 - Venue
 - Guest Speaker
-- Prerequisites (if applicable)
-- Prizes (if applicable)
-- Special notes (if applicable)
+- Prerequisites
+- Prizes
 - Feedback (after the event concludes)
 - Winners (after the event concludes)
 - Special Notes etc
