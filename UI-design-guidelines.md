@@ -9,7 +9,10 @@ This guide aims to provide a basic UI roadmap of the project. The app would have
 
 The login screen would be the first screen visible when the user opens the app. This screen would consist of the following elements
 1) A centre aligned club logo
-2) A sign-in button
+2) App name
+3) A Google sign-in button
+
+The Google sign-in button would display the Google login dialog automatically when pressed so we won't need any other element like text fields or sign-up buttons as seen in other application designs.
 
 ## Event Screen
 
@@ -18,7 +21,7 @@ The event screen lists the upcoming events of the club. The list of events would
 This screen would also contain a side drawer for providing accessibility to features like 
 - Past and archived events
 - Switching theme
-- Send feedbacks/report issues
+- Send feedback/report issues
 - Logout button
 
 ## Event Details Page
