@@ -5,6 +5,8 @@ This guide aims to provide a basic UI roadmap of the project. The app would have
 2) Event Screen
 3) Event Detail Screen
 
+Take a look at the [mock designs](https://www.figma.com/file/V64wpkQPOdCVGPp8Nrb2o4/Club-Calender?node-id=0%3A1) to get more insights about the application. (design credits: [Chirag Mathur](https://github.com/Chirag-Mathur))
+
 ## Login Screen
 
 The login screen would be the first screen visible when the user opens the app. This screen would consist of the following elements
